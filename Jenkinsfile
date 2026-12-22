@@ -1,3 +1,4 @@
+```groovy
 pipeline {
     agent any
 
@@ -25,6 +26,7 @@ pipeline {
 
         stage('Run Application') {
             steps {
+                echo 'Running Python application'
                 bat 'python app.py'
             }
         }
@@ -40,3 +42,4 @@ pipeline {
         }
     }
 }
+```
